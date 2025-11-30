@@ -5,7 +5,7 @@
 ---
 
 ## 📂 Структура проєкту
-
+```
 GO_Project/
 ├── cmd/
 │ └── server/
@@ -16,7 +16,7 @@ GO_Project/
 │ └── handlers.go # HTTP хендлери
 ├── go.mod # Go Modules
 └── go.sum # Залежності
-
+```
 
 ---
 
