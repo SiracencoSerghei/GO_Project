@@ -1,6 +1,6 @@
 # GO_Project
 
-Це мінімальний Go-проєкт з **senior-level структурою**, який містить HTTP-сервер з двома маршрутами: `/` та `/ping`.
+Це мінімальний Go-проєкт, який містить HTTP-сервер з двома маршрутами: `/` та `/ping`.
 
 ---
 
@@ -44,12 +44,12 @@ go run cmd/server/main.go
 ```bash
 curl http://localhost:8080/
 ```
-# Відповідь: "Hello from root!"
+     -- Відповідь: "Hello from root!"
 
 ```bash
 curl http://localhost:8080/ping
 ```
-# Відповідь: "{"message":"pong"}"
+     -- Відповідь: "{"message":"pong"}"
 
 ---
 
@@ -71,6 +71,7 @@ go get <package-name>
 Доступ до БД/файлів — в internal/repository
 
 Утиліти — в pkg/
+
 ---
 ### 7. Додатково
 Додай хендлер у handlers.go
