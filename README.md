@@ -26,6 +26,7 @@ GO_Project/
 
 ```bash
 cd path/to/GO_Project
+```
 
 ### 2. Ініціалізація Go Modules (якщо ще не зроблено)
 
